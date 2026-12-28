@@ -1,6 +1,6 @@
 using System;
 
-public class CurrencyConverter : ICurrencyConverter
+public class CurrencyConversionEngine : ICurrencyConverter
 {
     public decimal Convert(
         decimal amount,
