@@ -189,8 +189,7 @@ namespace CurrencyConverter
 
             try
             {
-                global::CurrencyConverter converter =
-                    new global::CurrencyConverter();
+                global::CurrencyConversionEngine converter = new global::CurrencyConversionEngine();
 
                 decimal result = converter.Convert(
                     amount,
