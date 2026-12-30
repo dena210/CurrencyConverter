@@ -183,11 +183,7 @@ namespace CurrencyConverter
 
             string currency = cmbCurrency.SelectedItem.ToString();
 
-            var dates = service.GetAvailableDates()
-                .Where(d => d.Date >= dtpFrom.Value.Date &&
-                            d.Date <= dtpTo.Value.Date)
-                .OrderBy(d => d)
-                .ToList();
+            var data
 
             chart.Series[0].Points.Clear();
 
