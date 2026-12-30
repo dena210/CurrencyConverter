@@ -15,7 +15,7 @@ public class CurrencyDisplay
         {
             rows.Add(Tuple.Create(
                 item.Key,
-                item.Key,
+                item.key,
                 item.Value
             ));
         }
