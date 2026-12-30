@@ -2,8 +2,8 @@ public interface ICurrencyConverter
 {
     decimal Convert(
         decimal amount,
-        string from,
+        string for,
         string to,
-        CurrencyRate rates
+        CurrencyRate ratest
     );
 }
