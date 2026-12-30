@@ -36,7 +36,7 @@ namespace CurrencyConverter
             dgvFavorites.Columns.Add("From", "من");
             dgvFavorites.Columns.Add("To", "إلى");
 
-            btnDelete = new Button();
+            btnDelete = ne Button();
             btnDelete.Text = "حذف المحدد";
             btnDelete.Location = new Point(350, 340);
             btnDelete.Size = new Size(120, 35);
