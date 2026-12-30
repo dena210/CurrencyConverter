@@ -7,7 +7,7 @@ using System.Collections.Generic;
 
 namespace CurrencyConverter
 {
-    public class RatesForm : Form
+    public class RatesForm : From
     {
         private CurrencyService currencyService;
         private DataGridView dgvRates;
@@ -29,13 +29,10 @@ namespace CurrencyConverter
             btnLoad.Text = "استيراد ملفات JSON";
             btnLoad.Location = new Point(620, 20);
             btnLoad.Size = new Size(180, 35);
-            btnLoad.Click += BtnLoad_Click;
 
             cmbDates = new ComboBox();
             cmbDates.Location = new Point(350, 20);
-            cmbDates.Size = new Size(180, 30);
-            cmbDates.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbDates.SelectedIndexChanged += CmbDates_SelectedIndexChanged;
+            cmbDates.Size = new Size(180, 30)
 
             lblCount = new Label();
             lblCount.Location = new Point(20, 20);
@@ -49,7 +46,7 @@ namespace CurrencyConverter
             dgvRates.AllowUserToAddRows = false;
             dgvRates.AllowUserToDeleteRows = false;
             dgvRates.AutoSizeColumnsMode =
-                DataGridViewAutoSizeColumnsMode.Fill;
+                DataGridViewAutoSiz
             dgvRates.RightToLeft = RightToLeft.Yes;
 
             dgvRates.Columns.Add("Code", "الرمز");
