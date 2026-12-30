@@ -13,7 +13,7 @@ public class CurrencyValidator
                rates.Rates.ContainsKey(currency);
     }
 
-    public bool IsValidDate(DateTime date)
+public bool IsValidDate(DateTime date)
     {
         return date <= DateTime.Today;
     }
