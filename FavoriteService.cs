@@ -7,7 +7,7 @@ public class FavoriteService
 
     public FavoriteService()
     {
-        favorites = new List<Tuple<string, string>>();
+        favorites = new List<Tuple<string, string>>);
     }
 
     public bool AddFavorite(string from, string to)
