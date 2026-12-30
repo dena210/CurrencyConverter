@@ -20,7 +20,7 @@ public class CurrencyService
                 .GetProperty("date").GetString();
 
             DateTime date = DateTime.ParseExact(
-                dateText,
+                data text,
                 "yyyy-MM-dd",
                 CultureInfo.InvariantCulture
             );
