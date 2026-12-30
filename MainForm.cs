@@ -32,7 +32,6 @@ namespace CurrencyConverter
             btnMenu.Text = "☰";
             btnMenu.Dock = DockStyle.Top;
             btnMenu.Height = 45;
-            btnMenu.Click += BtnMenu_Click;
 
             AddMenuButton("الرئيسية", 55);
             AddMenuButton("أسعار العملات", 105);
