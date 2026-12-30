@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 namespace CurrencyConverter
 {
-    public class LoginForm : Form
+    public class LoginForm : From 
     {
         private TextBox txtUsername;
         private TextBox txtPassword;
